@@ -1,6 +1,6 @@
 cask "switchman" do
-  version "1.8.1,1801"
-  sha256 "65ccb81379d26d5a94bdb9db133c2a8fa51e3e9bc6cbcca4c516dfd01561ec44"
+  version "1.8.2,1802"
+  sha256 "4d1fdb15c5055e3582acd97377ffc11799e6abbca7385d2da69156612a79b86d"
 
   url "https://dl.switchman.app/releases/Switchman-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Switchman"
